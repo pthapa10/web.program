@@ -1,0 +1,151 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+/*Grouping Selector*/
+h1,h2,h3,h4,h5,h6{
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* Element Selector*/
+ p{
+    color:#ffccee;
+    border:2px solid #eeffcc;
+}
+/*class Selector*/
+.heading{
+    font-size:25px;
+    text-decoration: overline;
+    font-variant: small-caps;
+}
+/* Id Selector*/
+#container{
+    width:1320px;
+    min-height:500px;
+    background-color:#e8e8eb;
+    margin:auto auto
+}
+/* Group Selector*/
+img, video{
+    width:100%;
+    height:auto;
+}
+
+#topmenu{
+    width:100%;
+    min-height:50px;
+    background-color: antiquewhite;
+    border-radius: 0px 0px 50px 50px;
+}
+#topmenu ul{
+    list-style-type: none;
+}
+#topmenu ul li{
+    display: inline-block;
+    margin-left:20px;
+    margin-right:20px;
+}
+#topmenu ul li a{
+    text-decoration: none;
+}
+#topmenu ul li a:hover{
+    text-decoration: overline;
+}
+
+.row{min-height:5px;}
+.col100{width:100%;}
+.clol75{width:75%; float:left;}
+.clol50{width:50%; float:left;}
+.clol25{width:25%; float:left;}
+.clear{clear:both;}
+
+
+#social{
+    width:50px;
+    right:00px;
+    background-color:#ff0000;
+    min-height:150px;
+    position: fixed;
+    top:150px;
+    border-radius:25px 0px 0px 25px;
+}
+
+#social ul{
+    list-style-type: none;
+}
+#social ul li{
+    color:#ffffff;
+    font-size:25px;
+    font-weight: bold;
+    margin-left: 10px;
+   margin-bottom:10px;
+   margin-top:10px;
+}
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Center the navigation box */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 30px;
+    background-color: #ffffff;
+}
+
+/* Navigation box styling */
+.nav-box {
+    display: flex;               /* Arrange items horizontally */
+    gap: 30px;                   /* Space between menu items */
+    padding: 15px 30px;          /* Inner spacing */
+    border-radius: 8px;          /* Rounded corners */
+    background-color: #fff;      /* White background */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08); /* Soft shadow */
+}
+
+/* Menu links */
+.nav-box a {
+    text-decoration: none;       /* Remove underline */
+    color: #222;                 /* Dark text */
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav-box a:hover {
+    color: #007bff;              /* Blue on hover */
+}
+.box{
+    
+}
+
+@media only screen and (max-width :992px) {
+    body {
+        background-color: rgb(52, 46, 61);
+
+    }
+    .colmd100{width: 100%;}
+        .colmd50{width: 75%; float: left;}
+
+
+    
+}
+
+    body {
+        background-color: rgb(52, 46, 61);
+
+    }
+    .colmd100{width: 75%;}
+        .colmd50{width: 75%; float: left;}
+
+
+    
+
+
